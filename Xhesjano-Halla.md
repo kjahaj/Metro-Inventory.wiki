@@ -24,4 +24,4 @@ Next Steps Going forward, we will be focusing on the following tasks:
 Defining the requirements for the system Creating a detailed project plan and timeline Establishing the development and testing environment Starting the development process Conclusion Overall, our first week was productive and successful in setting the foundation for our project. We are excited to continue our work and deliver a high-quality solution to schools. Our team is committed to effective communication and collaboration as we move forward in the development process.
 
 
-##Week 2##
+**Week 2**
