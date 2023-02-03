@@ -1,4 +1,4 @@
-##Week 1
+## Week 1
 
 Introduction As a newly formed group, we have spent our first week laying the groundwork for our project to create a school inventory system. Our goal is to provide schools with a comprehensive solution for tracking and managing their assets.
   
@@ -24,7 +24,7 @@ Next Steps Going forward, we will be focusing on the following tasks:
 Defining the requirements for the system Creating a detailed project plan and timeline Establishing the development and testing environment Starting the development process Conclusion Overall, our first week was productive and successful in setting the foundation for our project. We are excited to continue our work and deliver a high-quality solution to schools. Our team is committed to effective communication and collaboration as we move forward in the development process.
 
 
-##Week 2
+## Week 2
 Introduction
 The second week of our project was focused on determining the direction for our development efforts and establishing a methodology for our work.
 
@@ -39,7 +39,7 @@ We agreed to use the Scrum methodology, which is an agile approach to software d
 
 Conclusion
 The second week was productive and allowed us to make significant progress in establishing the direction and methodology for our project. Our team is excited to continue our work and deliver a high-quality solution for schools to manage their assets effectively.
-##Week 3
+## Week 3
 Introduction
 This week our focus was on creating a visual identity for our project and updating the documentation .
 
@@ -51,7 +51,7 @@ I also spent time updating the documentation file to ensure that it accurately r
 
 This week was productive and allowed us to make progress in establishing the visual identity for our project. The updated documentation will serve as an important reference for the team as we continue to develop the school inventory system. We are excited to continue our work and deliver a high-quality solution for schools to manage their assets effectively.
 
-##Week 4
+## Week 4
 Introduction
 This week, our focus was on developing a clear understanding of the requirements for our project and creating a visual representation of these requirements.
 
@@ -70,7 +70,7 @@ Begin development of the system
 Conclusion
 This week was an important step in the development of the school inventory system. The use case diagrams provide a clear visual representation of the requirements for the system and will be used to guide the development process. We are excited to continue our work and deliver a high-quality solution for schools to manage their assets effectively.
   
-##Week 5
+## Week 5
 Introduction
 This week, my focus was on refining the requirements for our project and creating additional visual representations to help communicate these requirements.
 
@@ -84,7 +84,7 @@ Requirements Refinement
 The updated Use Case diagrams and User Story diagrams were created as part of our ongoing requirements refinement process. This process involves working to ensure that all requirements are captured and that the requirements are well understood by the development team.
 Conclusion
 This week was an important step in the development of the school inventory system. The updated Use Case diagrams and User Story diagrams provide a clear and detailed view of the requirements for the system and will be used to guide the development process. We are excited to continue our work and deliver a high-quality solution for schools to manage their assets effectively.  
-##Week 6
+## Week 6
 Introduction
 This week, my focus was on refining the requirements for our project and creating additional visual representations to help communicate these requirements.
 
@@ -100,7 +100,7 @@ Begin development of the system
 Conclusion
 This week was an important step in the development of the school inventory system. The collaboration diagrams provide a clear view of the interactions between the components of the system and will be used to guide the development process. We are excited to continue our work and deliver a high-quality solution for schools to manage their assets effectively.
   
-##Week 7
+## Week 7
 Introduction
 This week, my focus was on refining the design of the school inventory system and ensuring that all requirements are accurately captured.
 
@@ -109,7 +109,7 @@ I updated the Collaboration diagrams that were created in the previous week to e
 Conclusion
 This week was an important step in the development of the school inventory system. The updated collaboration diagrams provide a clear view of the interactions between the components of the system and will be used to guide the development process. We are confident that this design will result in a high-quality solution for schools to manage their assets effectively.
 
-##Week 8
+## Week 8
 Introduction
 This week, my focus was on finalizing the design of the school inventory system and ensuring that all requirements are accurately captured.
 
@@ -121,7 +121,7 @@ In addition to updating the Collaboration diagrams, I also reviewed and updated 
 Conclusion
 This week was a major milestone in the development of the school inventory system. The updated and finalized diagrams provide a clear and comprehensive view of the interactions between the components of the system and will serve as a foundation for the development process.
   
-##Week 9
+## Week 9
 Introduction
 This week, our focus was on reviewing the design of the school inventory system and making any necessary corrections.
 
@@ -133,7 +133,7 @@ Based on the discussions during the meeting, I made necessary corrections to the
 Conclusion
 This week was an important step in the development of the school inventory system. The meeting and design corrections helped to ensure that the design of the system accurately reflects the requirements. The updated diagrams will serve as a foundation for the development process and will help guide the team as they begin development.  
 
-##Week 10
+## Week 10
 Introduction
 This week marks the final week of the School Inventory System project. The focus of this week was on adding the final touches to the diagrams and documentation and finalizing my work on the project.
 
