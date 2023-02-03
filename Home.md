@@ -48,10 +48,28 @@ We also did the database part of the project with the following diagrams:
 * Entity relationship diagram  
 * 3 levels of Data Flow Diagram  
 * RS  
-  
+
+Regarding the documentation part we added some features in the Non-Functional Requirements part.
+
 ## Week 7  
-On this week as always we showed each other everything that we had researched:
-1. 
+On this week as always we showed each other everything that we had researched mostly we revised the database part.  
+We started with the famous UML diagrams this week and the following was done:
+* Activity diagrams  
+* Component diagrams  
+* Package diagrams  
+
+  
+## Week 8
+As per every week, we showed each other every diagram that we had done and made the corrections where needed.
+This week the following UML diagrams were done:
+* Sequence diagrams  
+* Interaction Overview Diagrams  
+* Collaboration Diagrams  
+
+
+
+
+
 
  
 
