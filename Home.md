@@ -47,7 +47,11 @@ This week we gathered and discussed about the following
 We also did the database part of the project with the following diagrams:  
 * Entity relationship diagram  
 * 3 levels of Data Flow Diagram  
-* RS
+* RS  
+  
+## Week 7  
+On this week as always we showed each other everything that we had researched:
+1. 
 
  
 
