@@ -12,7 +12,7 @@ _We are really looking forward to this project._
 Started by presenting the research done by each member for the first phase of the project which was research. We choose our work methodology and based on that we selected the appropriate tools and software to organize it. Also, define the working stages and flow.  
 
 * We decided the work methodology to be **scrum (agile).**  
-* We decided that the software and tools that we would use to communicate/document and would mainly be : **1: GitHub | 2: Whatsapp | 3: Word **  
+* We decided that the software and tools that we would use to communicate/document and would mainly be : **1: GitHub | 2: Whatsapp | 3: Word | 4: draw.io | 5: ERDplus**  
   
 ## Week 3  
 This week was focused of documentation. We started the word document by making a logo. We also started the summery of the project which consists of:  
@@ -30,7 +30,13 @@ We also started with:
 * Dependencies  
   
 ## Week 5  
-In the fifth week we started with
+In the fifth week we started with the real work. We started with the diagrams.  
+This week the following diagrams were done: 
+* BPMN  
+* Use cases  
+Also this week the Functional Requirement was completed in the word documentation.
+
+
 
 
 
