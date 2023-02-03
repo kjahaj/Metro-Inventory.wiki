@@ -5,4 +5,7 @@ Firstly we choose the topic of the project. We chose to do an inventory system f
  So, as the "future game changers" we decided to make this Web-App to help our university with the documentation of the stock. We also decided that we would make some other very useful features like: professors making request if anything physically related to the class is not working properly or they want something new (the service or IT dep will come to their help as they get notifications).  
 Another feature is that the finance can look up to condition of the items and determine when to buy new stock, as well as documenting the experiences with suppliers.  
   
-_We are really looking forward to this project._
+_We are really looking forward to this project._  
+  
+  
+## Week 2
