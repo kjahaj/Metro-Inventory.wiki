@@ -57,6 +57,7 @@ We started with the famous UML diagrams this week and the following was done:
 * Activity diagrams  
 * Component diagrams  
 * Package diagrams  
+* State diagrams
 
   
 ## Week 8
@@ -65,6 +66,16 @@ This week the following UML diagrams were done:
 * Sequence diagrams  
 * Interaction Overview Diagrams  
 * Collaboration Diagrams  
+  
+## Week 9
+This week we concluded most of the project except some small things that were overlooked  
+
+We finished the UML diagrams with the:  
+* Class diagram  
+* Object diagram  
+* Deployment diagram  
+Regarding the documentation we finished the last Non-Functional Requirements.
+
 
 
 
