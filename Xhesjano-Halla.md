@@ -1,4 +1,4 @@
-**Week1  **
+**Week1**
 
 Introduction As a newly formed group, we have spent our first week laying the groundwork for our project to create a school inventory system. Our goal is to provide schools with a comprehensive solution for tracking and managing their assets.
   
