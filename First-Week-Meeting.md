@@ -1,0 +1,1 @@
+* Firstly we all did a meeting concerning the topic where members gave their opinions on the topics they have selected to present to the group. They gave a brief explanation on each. Some of the ideas were Netflix clone, Weather app, AI shopping app etc.* 
