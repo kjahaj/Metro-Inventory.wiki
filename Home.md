@@ -74,7 +74,16 @@ We finished the UML diagrams with the:
 * Class diagram  
 * Object diagram  
 * Deployment diagram  
-Regarding the documentation we finished the last Non-Functional Requirements.
+Regarding the documentation we finished the last Non-Functional Requirements.  
+  
+## Week 10  
+_**The final sprint**_  
+  
+This week we fixed every problem with the diagrams\documentation and added the overlooked parts left from other week.  
+The final touch of the project:
+* The simple UI  
+After this we are ready to hande the project!
+
 
 
 
