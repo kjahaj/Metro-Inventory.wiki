@@ -34,7 +34,26 @@ In the fifth week we started with the real work. We started with the diagrams.
 This week the following diagrams were done: 
 * BPMN  
 * Use cases  
-Also this week the Functional Requirement was completed in the word documentation.
+Also this week in the documentation the following was added:  
+* Functional requirements  
+  
+## Week 6  
+This week we gathered and discussed about the following 
+
+1. Discussed & analyzed the work done for this week.  
+2. Discussed & analyzed the first draft of the project logo.  
+3. Completed the third draft of the Requirements Specification Document.  
+  
+We also did the database part of the project with the following diagrams:  
+* Entity relationship diagram  
+* 3 levels of Data Flow Diagram  
+* RS
+
+ 
+
+
+
+
 
 
 
